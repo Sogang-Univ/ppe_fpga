@@ -1,6 +1,8 @@
 # ppe_fpga
 PPE monitoring AI Hardware Accelerator
 
+# [Original Repo](https://github.com/YHJ659/ppe_fpga)에서 update되고 있습니다.
+
 # detail spec
 FPGA 보드안 available DSP는 총 1248개
 
